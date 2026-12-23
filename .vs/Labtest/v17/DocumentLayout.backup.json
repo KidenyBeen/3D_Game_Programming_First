@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\LabProject02-01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\LabProject02-01.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Scene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\Scene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameFramework.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\GameFramework.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\GameObject.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\GameObject.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Mesh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\Mesh.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Mesh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\Mesh.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GraphicsPipeline.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\GraphicsPipeline.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Camera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\Camera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\Camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D0DE8074-915D-4349-A052-074A6061DCD9}|LabProject02-01\\LabProject02-01.vcxproj|solutionrelative:LabProject02-01\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameFramework.cpp",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameFramework.cpp",
+              "RelativeDocumentMoniker": "LabProject02-01\\GameFramework.cpp",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameFramework.cpp",
+              "RelativeToolTip": "LabProject02-01\\GameFramework.cpp",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-09T13:42:59.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Player.h",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Player.h",
+              "RelativeDocumentMoniker": "LabProject02-01\\Player.h",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Player.h",
+              "RelativeToolTip": "LabProject02-01\\Player.h",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABgAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-05-09T13:40:38.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Player.cpp",
+              "RelativeDocumentMoniker": "LabProject02-01\\Player.cpp",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Player.cpp",
+              "RelativeToolTip": "LabProject02-01\\Player.cpp",
+              "ViewState": "AQIAAGsAAAAAAAAAAAAAAHgAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-09T11:07:34.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Scene.cpp",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Scene.cpp",
+              "RelativeDocumentMoniker": "LabProject02-01\\Scene.cpp",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Scene.cpp",
+              "RelativeToolTip": "LabProject02-01\\Scene.cpp",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAYwBYBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-08T17:50:04.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mesh.h",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Mesh.h",
+              "RelativeDocumentMoniker": "LabProject02-01\\Mesh.h",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Mesh.h",
+              "RelativeToolTip": "LabProject02-01\\Mesh.h",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAAAHAAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-30T12:44:31.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mesh.cpp",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Mesh.cpp",
+              "RelativeDocumentMoniker": "LabProject02-01\\Mesh.cpp",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Mesh.cpp",
+              "RelativeToolTip": "LabProject02-01\\Mesh.cpp",
+              "ViewState": "AQIAAOwAAAAAAAAAAAAAADMBAABZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-30T12:01:08.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameObject.h",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameObject.h",
+              "RelativeDocumentMoniker": "LabProject02-01\\GameObject.h",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameObject.h",
+              "RelativeToolTip": "LabProject02-01\\GameObject.h",
+              "ViewState": "AQIAAFQAAAAAAAAAAAAIwH0AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-26T16:57:38.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GameObject.cpp",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameObject.cpp",
+              "RelativeDocumentMoniker": "LabProject02-01\\GameObject.cpp",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GameObject.cpp",
+              "RelativeToolTip": "LabProject02-01\\GameObject.cpp",
+              "ViewState": "AQIAALkAAAAAAAAAAAAYwCgBAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-26T16:56:48.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LabProject02-01.cpp",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\LabProject02-01.cpp",
+              "RelativeDocumentMoniker": "LabProject02-01\\LabProject02-01.cpp",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\LabProject02-01.cpp",
+              "RelativeToolTip": "LabProject02-01\\LabProject02-01.cpp",
+              "ViewState": "AgIAAKUAAAAAAAAAAAAAALsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-05-06T12:54:21.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GraphicsPipeline.h",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GraphicsPipeline.h",
+              "RelativeDocumentMoniker": "LabProject02-01\\GraphicsPipeline.h",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\GraphicsPipeline.h",
+              "RelativeToolTip": "LabProject02-01\\GraphicsPipeline.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-30T13:04:18.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Camera.h",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Camera.h",
+              "RelativeDocumentMoniker": "LabProject02-01\\Camera.h",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Camera.h",
+              "RelativeToolTip": "LabProject02-01\\Camera.h",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEUAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2024-04-15T16:15:00.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Camera.cpp",
+              "DocumentMoniker": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Camera.cpp",
+              "RelativeDocumentMoniker": "LabProject02-01\\Camera.cpp",
+              "ToolTip": "D:\\\uAC1C\uBC1C\uC911\uC778 \uCF54\uB4DC\uB4E4\\\uACFC\uC81C\\3D\uAC8C\uC784\uD504\uB85C\uADF8\uB798\uBC0D\\3D\uAC8C\uC7841 \uACFC\uC81C01(\uC548\uC7AC\uBAA8-2022182048)\\LabProject02-01\\Camera.cpp",
+              "RelativeToolTip": "LabProject02-01\\Camera.cpp",
+              "ViewState": "AQIAAIoAAAAAAAAAAAAAAFwAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-15T16:13:42.535Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
